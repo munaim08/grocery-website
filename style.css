@@ -1,0 +1,285 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.Main {
+    background-color: #dee3df;
+    max-width: 1200px;
+    margin: auto;
+    padding-top: 50px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+    background-color: #fefefe;
+    height: 100%;
+    position: relative;
+
+}
+
+.nav-logo {
+    display: flex;
+}
+
+.header-section {
+    max-width: 100%;
+    margin: 0 auto;
+    position: sticky;
+    z-index: 1;
+    top: 0;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+
+}
+
+.header {
+    width: 100%;
+    height: 50px;
+    background-color: white;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border: none;
+    border-radius: 10px;
+    height: 100vh;
+
+
+}
+
+.fresh-logo {
+    width: 40px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: orange;
+}
+
+.logo:hover {
+    text-decoration: 3px underline gray;
+}
+
+
+
+nav>ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    font-size: 18px;
+    margin-left: 10px;
+    margin-top: 5px;
+}
+
+nav>ul>li {
+    text-decoration: none;
+    color: black;
+}
+
+nav>ul>li:hover {
+    text-decoration: orange;
+    text-decoration-thickness: 3px;
+    text-decoration-line: underline;
+}
+
+.nav-last {
+    display: flex;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    padding: 2px 8px;
+    width: 60%;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    margin-left: 10px;
+}
+
+.search {
+    padding: 6px 10px;
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 20px;
+}
+
+.search-box:hover {
+    border: 1px solid orange;
+
+}
+
+
+.signup {
+    width: 30%;
+    height: 30px;
+    background-color: rgb(236, 230, 230);
+    border: 2px solid orange;
+    border-radius: 5px;
+    font-size: 20px;
+    margin-left: 10px;
+    margin-top: 5px;
+}
+
+.signup:hover {
+    background-color: orange;
+}
+
+.hero {
+    background-color: #2b6e4e;
+    border-radius: 20px;
+    height: 580px;
+    margin-top: 10px;
+    padding: 100px;
+    position: relative;
+    display: flex;
+}
+
+.left {
+    width: 50%;
+}
+
+.right {
+    width: 50%;
+
+}
+
+.hero-image {
+    position: absolute;
+    top: 0px;
+    padding: 0px;
+    margin: 0px;
+}
+
+li>ul>input>.search {
+    border: none;
+    outline: none;
+
+}
+
+.search-box {
+    display: flex;
+
+}
+
+.free {
+    display: flex;
+
+    background-color: #548b72;
+    color: #f3fffc;
+    padding: 5px;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.left {
+    width: 50%;
+}
+
+.left>h1 {
+
+    color: #f3fffc;
+    font-size: 40px;
+}
+
+.hero>.left>p {
+    padding-top: 10px;
+    color: #f3fffc;
+}
+
+.hero>.left>.shop-button {
+    margin-top: 10px;
+    border: none;
+    border: 2px solid orange;
+    width: 140px;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.shop-button:hover {
+    background-color: orange;
+}
+
+.delivery-box {
+    display: flex;
+    margin-top: 50px;
+    background-color: #548b72;
+    border-radius: 10px;
+    width: 50%;
+    padding: 10px;
+    border: 1PX SOLID rgba(27, 27, 27, 0.719);
+}
+
+#toggle-btn {
+    display: none;
+}
+
+.close,
+.open {
+    display: none;
+}
+
+/* -----responsive---- */
+@media (max-width: 1071px) {
+    .open {
+        display: block;
+        padding-left: 300px;
+        size: 600%;
+
+    }
+
+    .close {
+        display: block;
+    }
+
+    .menu-items {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 0px;
+        background-color: white;
+        width: 80%;
+        padding: 10px;
+        height: 850px;
+    }
+
+    .hero {
+        margin-top: 5px;
+        max-width: 98%;
+    }
+
+    .free {
+        width: 70%;
+    }
+
+    .left,
+    .right {
+        width: 45%;
+    }
+
+    /* .nav-last{
+        display: none;
+         position: absolute;
+        top: 100px;
+    } */
+    #toggle-btn:checked~.menu-items,
+    .search-box,
+    .signup,
+    .nav-last {
+        display: block;
+        left: 0px;
+        top: 0px;
+
+    }
+}
